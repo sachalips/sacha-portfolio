@@ -44,25 +44,28 @@ export default function Hero() {
               className="font-display uppercase leading-[0.88] tracking-tight"
               style={{ fontSize: 'clamp(1.8rem, 7vw, 7.5rem)' }}
             >
-              {line(0.15, 'left', 'MARKETING × DESIGN')}
-              {line(0.3, 'right', '× RELATION')}
-              {line(0.45, 'left',
-                <span className="relative inline-block">
-                  HUMAINE.
-                  <MarkerCircle
-                    delay={1.1}
-                    style={{
-                      position: 'absolute',
-                      top: '-18%',
-                      left: '-6%',
-                      width: '112%',
-                      height: '136%',
-                      pointerEvents: 'none',
-                    }}
-                  />
-                </span>
+              {line(0.15, 'left', 'MARKETING')}
+              {line(0.3, 'right', '× DESIGN')}
+              {line(0.45, 'left', 'AUGMENTÉS')}
+              {line(0.6, 'right',
+                <>
+                  PAR{' '}
+                  <span className="relative inline-block">
+                    L&apos;IA.
+                    <MarkerCircle
+                      delay={1.1}
+                      style={{
+                        position: 'absolute',
+                        top: '-18%',
+                        left: '-6%',
+                        width: '112%',
+                        height: '136%',
+                        pointerEvents: 'none',
+                      }}
+                    />
+                  </span>
+                </>
               )}
-              {line(0.6, 'right', 'AUGMENTÉ PAR L\'IA.')}
             </h1>
 
             <motion.p

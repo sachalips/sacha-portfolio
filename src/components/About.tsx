@@ -64,9 +64,9 @@ export default function About() {
           transition={{ duration: 0.7, delay: 0.2 }}
         >
           Étudiant en Master PGE Marketing &amp; Communication à l&apos;ISG Paris, je construis
-          des marques et des projets là où le marketing, le design et la relation humaine se
-          rencontrent. J&apos;ai cette double énergie : très opérationnel sur le digital et l&apos;IA,
-          et profondément à l&apos;aise dans la relation client, le commercial et le face-à-face.
+          des marques et des projets à la croisée du marketing et du design. J&apos;ai cette double
+          énergie : très opérationnel sur le digital et l&apos;IA, et toujours proche de mes clients,
+          du premier appel jusqu&apos;au face-à-face.
           Je crois qu&apos;un bon projet, c&apos;est d&apos;abord une bonne conversation.
         </motion.p>
 
@@ -98,7 +98,7 @@ export default function About() {
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.8, delay: 0.3 }}
         >
-          L&apos;IA est un levier. Le métier reste humain.
+          L&apos;IA me fait gagner du temps. Je le passe avec mes clients.
         </motion.p>
       </div>
     </section>
