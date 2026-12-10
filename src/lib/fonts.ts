@@ -1,30 +1,15 @@
-import { Anton, Instrument_Serif, JetBrains_Mono, Inter } from 'next/font/google'
+import { Hedvig_Letters_Serif, Geist } from 'next/font/google'
 
-export const fontDisplay = Anton({
-  weight: '400',
-  subsets: ['latin'],
-  variable: '--font-anton',
+export const fontDisplay = Hedvig_Letters_Serif({
+  subsets: ['latin', 'latin-ext'],
+  axes: ['opsz'],
+  variable: '--font-hedvig',
   display: 'swap',
 })
 
-export const fontSerif = Instrument_Serif({
-  weight: '400',
-  style: ['normal', 'italic'],
-  subsets: ['latin'],
-  variable: '--font-serif-editorial',
-  display: 'swap',
-})
-
-export const fontMono = JetBrains_Mono({
+export const fontBody = Geist({
   subsets: ['latin'],
   weight: ['400', '500'],
-  variable: '--font-jetbrains',
-  display: 'swap',
-})
-
-export const fontSans = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-  variable: '--font-inter',
+  variable: '--font-geist',
   display: 'swap',
 })

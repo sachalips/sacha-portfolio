@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Hallmark working files (screenshots, records, the redesign's source archive)
+/.hallmark/
+
+# Claude local settings
+/.claude/

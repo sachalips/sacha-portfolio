@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The Hairline kernel ships as-is (@lucasmarkes/hairline); its figures are plain browser modules.
+    "public/hairline/**",
   ]),
 ]);
 

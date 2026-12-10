@@ -16,12 +16,16 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <About />
-        <Parcours />
-        <Experiences />
         <Projects />
         <Videos />
+        <About />
         <Ecommerce />
+        <section className="section section--l">
+          <div className="container paths">
+            <Parcours />
+            <Experiences />
+          </div>
+        </section>
         <Skills />
         <Contact />
       </main>
